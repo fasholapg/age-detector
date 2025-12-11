@@ -1,0 +1,6 @@
+flask
+deepface
+opencv-python
+tensorflow
+numpy
+flask-cors
